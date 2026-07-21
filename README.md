@@ -85,3 +85,7 @@ See `pii/eval_charts/chart_system_dashboard.png` for a full dashboard overview.
 ## Note on Test Data
 
 `pii/eval_dataset.py` contains deliberately synthetic PII strings (fake names, fake API key patterns, fake addresses) used as ground-truth fixtures for the evaluation suite. These are not real credentials.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
